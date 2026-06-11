@@ -1,0 +1,34 @@
+{
+  "name": "custodian-mcp",
+  "version": "0.1.0",
+  "description": "Governed agent-memory MCP server: fail-closed agent-key gateway, strict multi-tenant isolation, audited authorization. Standalone demonstration on synthetic data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Zac Plischka <zacplischka@gmail.com>",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prestart": "npm run build",
+    "start": "node dist/index.js",
+    "preseed": "npm run build",
+    "seed": "node dist/cli/seed.js",
+    "prekeys": "npm run build",
+    "keys": "node dist/cli/keys.js",
+    "predev:stdio": "npm run build",
+    "dev:stdio": "node dist/server/stdio.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

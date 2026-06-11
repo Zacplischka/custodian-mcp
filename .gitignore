@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Generated local data: seed corpus, minted keys (hashes), audit logs.
+data/*
+!data/.gitkeep
