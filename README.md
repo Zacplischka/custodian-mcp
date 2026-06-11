@@ -8,7 +8,8 @@ multi-tenant isolation, and audited authorization — on synthetic data.
 > agent-knowledge platform I built. It is not that system and contains none
 > of its code or data. The three tenants (acme, globex, initech) are
 > fictional, every knowledge entry is invented, and this repo makes no claims
-> about production usage of itself.
+> about production usage of itself. The production system's architecture is
+> written up as a case study: <https://zacplischka.dev/work/clarence>.
 
 ## Why governed memory
 
